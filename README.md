@@ -1,6 +1,6 @@
 # Unions och narrowing
 
-Code-along i tre delar. Vi börjar med att repetera gårdagen i ett lite större exempel. Sedan låter vi ett värde vara en av flera typer, och lär TypeScript att avgöra vilken.
+Code-along i tre delar. Vi börjar med att repetera gårdagen i ett litet, komplett exempel. Sedan låter vi ett värde vara en av flera typer, och lär TypeScript att avgöra vilken.
 
 ## Kom igång
 
@@ -15,7 +15,7 @@ Typerna som TODO:erna bygger på är exporterade i startversionen, så att proje
 
 ## Del 0: Repetition, kaféets beställningar
 
-`src/00-repetition.ts`. Morgonens beställningar i kassan. Skriv typerna med `type` och `interface`, sätt dem på arrayerna och skriv funktionerna som räknar ut kvitton, dagens försäljning och vad köket behöver veta. Allt från i går: arrayer, objekt, valfria egenskaper, `readonly`, parametrar och returtyper.
+`src/00-repetition.ts`. Morgonens beställningar i kassan. Skriv en `type` och ett `interface`, sätt typerna på datan och skriv två funktioner: vad en beställning kostar, och vilka beställningar köket ska läsa.
 
 ## Del 1: Unions och literal types
 
