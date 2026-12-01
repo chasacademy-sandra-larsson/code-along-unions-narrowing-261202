@@ -1,6 +1,6 @@
-# Unions, narrowing och type guards
+# Unions och narrowing
 
-Code-along i fem delar. I går gav vi värden en typ. I dag låter vi ett värde vara en av flera typer, och lär TypeScript att avgöra vilken.
+Code-along i tre delar. Vi börjar med att repetera gårdagen i ett lite större exempel. Sedan låter vi ett värde vara en av flera typer, och lär TypeScript att avgöra vilken.
 
 ## Kom igång
 
@@ -13,40 +13,30 @@ Ha DevTools (F12) öppet med **Console** synlig, och kör `npm run typecheck` of
 
 Typerna som TODO:erna bygger på är exporterade i startversionen, så att projektet går igenom `npm run check` innan du har använt dem.
 
+## Del 0: Repetition, kaféets beställningar
+
+`src/00-repetition.ts`. Morgonens beställningar i kassan. Skriv typerna med `type` och `interface`, sätt dem på arrayerna och skriv funktionerna som räknar ut kvitton, dagens försäljning och vad köket behöver veta. Allt från i går: arrayer, objekt, valfria egenskaper, `readonly`, parametrar och returtyper.
+
 ## Del 1: Unions och literal types
 
 `src/01-unions-och-literals.ts`. `string | number`, exakta värden som `'small' | 'medium' | 'large'`, och varför ett läge är bättre än tre booleans.
 
 ## Del 2: Narrowing
 
-`src/02-narrowing.ts`. Smalna av en union med `typeof`, truthiness, `in` och `instanceof`.
-
-## Del 3: Discriminated unions
-
-`src/03-discriminated-unions.ts`. Kaféets betalsätt: kort, Swish och faktura. En `switch` på `kind`, och `assertNever` som säger ifrån när ett nytt betalsätt läggs till men inte hanteras.
-
-## Del 4: Intersections
-
-`src/04-intersections.ts`. `&` sätter ihop typer: en produkt som också har id och tidsstämplar.
-
-## Del 5: unknown, any och type guards
-
-`src/05-unknown-och-type-guards.ts`. Data från `localStorage` som någon har ändrat i. `JSON.parse` ger `any`, som släpper igenom felet. `unknown` och en egen type guard fångar det.
+`src/02-narrowing.ts`. Smalna av en union med `typeof` och truthiness, och bli av med `null`. Samma kontroll behöver ni i morgon, när `querySelector` kan ge `null`.
 
 ## Begrepp
 
 | Begrepp | Betyder |
 |---|---|
 | Union `A \| B` | Antingen A eller B |
-| Literal type | Ett exakt värde som typ: `'card'` |
+| Literal type | Ett exakt värde som typ: `'small'` |
 | Narrowing | En kontroll i koden som smalnar av typen |
-| Discriminated union | En union där alla delar har ett gemensamt fält med olika literal-värden |
-| `never` | Typen för något som inte kan finnas |
-| Intersection `A & B` | Både A och B |
-| `unknown` | Vad som helst, men du måste kontrollera innan du använder det |
-| Type guard | En funktion som returnerar `value is T` |
 
 ## Efter passet
+
+`unknown` och egna type guards, för data från `localStorage` och API:er, tar vi i v50 onsdag (Data utifrån).
+
 
 - [TypeScript-handboken: Narrowing](https://www.typescriptlang.org/docs/handbook/2/narrowing.html)
 - [Övningar på codington.io](https://codington.io/typescript)

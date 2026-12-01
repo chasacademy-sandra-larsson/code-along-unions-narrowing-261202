@@ -11,32 +11,17 @@ const formatAmount = (amount: string | number): string => {
 
 // 2. Truthiness och null
 const greet = (name: string | null): string => {
+  // TODO: prova name.toUpperCase() utan kontroll. Vad säger TypeScript?
   // TODO: returnera `Hej ${name.toUpperCase()}` om name finns, annars 'Hej!'.
   console.log('2. name är', name);
   return 'Hej!';
 };
 
-// 3. in: finns egenskapen?
-type Drink = { name: string; temperature: 'hot' | 'cold' };
-type Pastry = { name: string; glutenFree: boolean };
-const describe = (item: Drink | Pastry): string => {
-  // TODO: använd if ('temperature' in item) för att skriva olika text för dryck och bakverk.
-  return item.name;
-};
+// 3. I morgon: querySelector kan ge null, precis som name ovan.
+// TODO: hovra över heading. Vilken typ har den? Lägg till en kontroll så att raden under går igenom.
+const heading = document.querySelector('h1');
+// console.log('2. rubriken:', heading.textContent.toUpperCase());
 
-// 4. instanceof
-const toMessage = (error: unknown): string => {
-  // TODO: om error instanceof Error, returnera error.message. Annars 'Okänt fel'.
-  console.log('2. fick:', error);
-  return 'Okänt fel';
-};
-
-console.log(
-  '2.',
-  formatAmount(39),
-  greet(null),
-  describe({ name: 'Te', temperature: 'hot' }),
-  toMessage(new Error('Oj')),
-);
+console.log('2.', formatAmount(39), formatAmount('gratis'), greet(null), greet('Ada'), heading);
 
 export {};
