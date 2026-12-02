@@ -3,7 +3,8 @@
 // 1. En union: det ena eller det andra
 // TODO: skriv type Id = string | number och en funktion showId(id: Id).
 //       Anropa den med 'kaffe' och med 42. Prova också med true.
-type Id = string | number;
+//type Id = string | number;
+
 
 // 2. Literal types: bara vissa exakta värden
 // TODO: skriv type Size = 'small' | 'medium' | 'large'.

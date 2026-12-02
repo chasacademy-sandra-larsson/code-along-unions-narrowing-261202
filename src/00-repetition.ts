@@ -29,7 +29,7 @@ export const bun: Product = { name: 'Kanelbulle', price: 35 };
 export const orders: Order[] = [
   { id: 1, customer: 'Ada', product: latte, quantity: 1 },
   { id: 2, customer: 'Grace', product: bun, quantity: 3, note: 'Värm dem' },
-  { id: 3, customer: 'Linus', product: latte, quantity: "2", note: 'Havremjölk' },
+  { id: 3, customer: 'Linus', product: latte, quantity: 2, note: 'Havremjölk' },
 ];
 
 // 3. Vad kostar en beställning?
